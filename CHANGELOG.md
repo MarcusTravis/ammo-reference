@@ -5,6 +5,59 @@ The plain-English summary for readers is the [Updates page](https://ammochart.ne
 
 Status key used in the audit tables: ✓ = matches source · ✎ = changed · ~ = generic row, inside the published range · ? = could not confirm (reason given).
 
+## 2026-12-01
+
+### Monthly data audit (December 2026)
+
+Commits: pending (prepared Dec 1, 2026 ~9 AM CT, held for the 4:45 PM CT publish window).
+
+Method: rows were re-matched to the named load or product from the November audit and compared with the maker's current page, or with Hornady's 2027 Product Catalog ballistics table (https://static.hornady.media/presscenter/docs/1411010468-1794610803-Hornady-2027-Product-Catalog.pdf, published Nov 13, 2026). Street and sale prices seen during Black Friday / Cyber Monday week were not used to change a row unless the maker's regular or list price had changed. `node tools/check-consistency.mjs` prints OK.
+
+#### Thermal scopes (thermal-scopes.html) — 20 rows · 17 checked · 1 changed
+
+| Row | What it is | Before → After | Source |
+|---|---|---|---|
+| RIX Storm S3 / S3R | Price | "$1,300–$2,000 · S3 $1,299 sale; S3R V2 $1,999" → "$1,300–$2,200 · S3 $1,299 sale; S3R V2 $2,199" | https://www.rixoptics.com/product/storm-s3r-v2-thermal-imaging-scope/ ($2,199.00, not on sale); S3 still $1,299 sale / $1,999: https://www.rixoptics.com/product/storm-s3-thermal-imaging/ |
+
+Matched: Pulsar XL60 ($4,999.97 / $6,999.97), Nocpix ACE S60R ($5,599 / $6,599), AGM Adder V2 ($6,594.50 / $7,495) and Rattler V2 ($1,745 / $1,995), RIX S2R ($999), WAVE Tempest 650 (list $4,499), ATN ThOR 5 LRF ($2,995 / $3,295), Hikmicro SH50L ($3,000 US listing), Trijicon REAP-IR and IR-Hunter ($8,239), DNT TNC4K219R ($1,332.99), HS325 ($999.99 / $1,110.99), HS635R ($2,221.99), HS650R ($2,444.43). Not re-checked: Thermion 2 XG50 (already marked discontinued), InfiRay TH35 V2 and Hikmicro TQ35 (no US maker price).
+
+#### Thermal monoculars (thermal-monoculars.html) — 20 rows · 19 checked · 1 changed
+
+| Row | What it is | Before → After | Source |
+|---|---|---|---|
+| Topdon TS004 | Price | "$389–$420 · Topdon $419.99" → "$389–$500 · Topdon $389 sale; list $499.99" | https://www.topdon.us/products/ts004 (regular $499.99, sale $389.00) |
+
+Matched: ATN BlazeSeeker 210 ($489 / $626), BlazeTrek 325 ($949 / $1,315), BlazeHunter XD 1280 LRF ($3,995 / $5,495); Pulsar Axion XQ19 ($1,049.97), Axion 2 XQ35 Pro ($1,999.97), Oryx LRF XG35 ($2,999.97), Telos XP50 ($3,699.97) and XL50 ($4,699.97); Vortex Veil 400 (MSRP $2,299.99); Nocpix Lumi line and Vista H50R ($3,550); AGM Taipan V2 ($745); Guide TE211M ($429 / $529). RIX Pocket K3 shows a holiday sale of $749 (row says $799 sale, list $899 unchanged): not changed.
+
+#### Rangefinders (rangefinders.html) — 17 rows · 17 checked · no changes
+
+Maker prices still match: SIG KILO8K-ABS Gen II (list $1,499.99), KILO3K ($349.99 list), Leica CRF Max ($1,500), Leupold RX-5000 ($799.99) and RX-FullDraw 5 ($499.99), Vortex Razor HD 4000 GB ($1,199.99), Viper HD 3000 ($599.99), Crossfire HD 1400 ($289.99), Triumph HD 850 ($149.99), Fury HD 5000 AB ($2,299.99), Bushnell R5 2000 AB ($249.95) and Broadhead 2 ($299.95), Athlon Midas 1 Mile ($362.49), Leica Geovid Pro AB+ ($3,599).
+
+#### Binoculars (binoculars.html) — 21 rows · 19 checked · no changes
+
+Matched maker prices for the Vortex, Bushnell, Nocs, Hawke, Leupold, Tract, Maven, Burris, Swarovski, Kite and SIG ZULU4 rows. Nikon Monarch M5 10x50 is on sale at $349.95, but its base price is still $389.95 (row unchanged).
+
+#### Rifle scopes (scopes.html) — 25 rows · 15 checked · no changes
+
+Vortex's current riflescope menus (https://vortexoptics.com/optics/riflescopes/crossfire.html, /viper.html, /strike-eagle.html, /venom.html, /razor.html, /diamondback.html, /triumph.html) and the Bushnell, Leupold, Trijicon, Arken and Nightforce pages were checked. Flagged, not changed: the **Crossfire II 3-9x40** is no longer on Vortex's Crossfire menu (now Crossfire HD 3-9x40, $259.99 MSRP), and the **Viper PST Gen II 5-25x50 FFP (EBR-7C)** is no longer on the Viper menu (only the SFP 5-25x50, $1,349.99, is listed). The Razor HD Gen III 6-36x56 MSRP is now $4,799.99, which puts the row's $2,800–$3,200 street estimate in question.
+
+#### Ammunition rows — no changes
+
+Hornady rows were matched by item number to the 2027 catalog ballistics table, and all speeds and energies still match: 8337, 81543, 81392, 81602, 81597, 81422, 81499, 81621, 80712, 82166, 82244 (hunting); 81597, 81391, 81500, 81620, 8270 (precision); 80275, 81543, 81602, 8152, 83464, 82244, 81391, 81500 (AR calibers); 83177, 83170 (rimfire); 82322, 82334, 82336, 82674, 8262, 8242, 8264 (big bore). Federal pages (223A, 243B, 270A, 7RA, 300WBS, GM65CRDPKTMK1, GM308M2, GM338LM2, F338FFS2), Remington Core-Lokt pages (27842, R27802, 29051, R21415, 22189), CCI 0030 and Norma .404 Jeffery still match.
+
+Could not confirm / left as is:
+- 6.5 Creedmoor 140 ELD Match (precision, AR): hornady.com still says G1 .646 and the 2027 printed catalog still says .610. Kept .646 (web figure), same as November.
+- .22 LR (hunting, rimfire, handguns): CCI now shows BC .130 for Mini-Mag 0030. The row is a generic "40 gr high velocity, varies by brand" figure (≈0.12), which is inside the range of common 40 gr loads. Not changed.
+
+#### Links
+
+- Internal links: 3,441 links checked on every page (plus the tips-page links and the `M` map). None are broken.
+- Outbound links: 156 unique URLs tested. One was dead: `https://www.hornady.com/catalogs` (404) → replaced with Hornady's current catalog page https://www.hornady.com/catalog (in the 2026-11-12 section below). Pages that returned 403/429 to automated checks (Vortex inactive-products list, SIG, Mossberg, Guns.com, Pyramyd Air, muzzleloadingforum.com, longrangehunting.com, ballisticengine.com, AirForce catalog PDF) are bot-blocked, not dead. The two spot-checked by hand loaded fine.
+
+#### Dates
+
+"Data last checked" (and the matching Dataset `dateModified`) bumped to 2026-12-01 on hunting, precision, AR calibers, rimfire, big bore, scopes, thermal scopes, thermal monoculars, rangefinders and binoculars. Home "Last updated" → Dec 1, 2026. `llms.txt` regenerated.
+
 ## 2026-11-21
 
 ### Chart notes updated to match the Nov 12 audit (no data values changed)
@@ -107,7 +160,7 @@ Pages: https://en.wikipedia.org/wiki/7.5×55mm_Swiss (GP 11 780 m/s, BC .505–.
 
 #### AR calibers (ar-calibers.html) — 20 rows
 
-Hornady rows checked against the 2026 Hornady catalog ballistics table (https://www.hornady.com/catalogs); aggregator = ballistic-buddy.com factory-load lists.
+Hornady rows checked against the 2026 Hornady catalog ballistics table (https://www.hornady.com/catalog); aggregator = ballistic-buddy.com factory-load lists.
 Energy uses the chart's formula; where a cartridge also appears on Hunting the Hunting figure (450,400 constant) is used so the two agree.
 
 | Row | Load | Status / source | Before → After |
