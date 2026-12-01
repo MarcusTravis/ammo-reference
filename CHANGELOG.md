@@ -9,7 +9,7 @@ Status key used in the audit tables: ✓ = matches source · ✎ = changed · ~ 
 
 ### Monthly data audit (December 2026)
 
-Commits: pending (prepared Dec 1, 2026 ~9 AM CT, held for the 4:45 PM CT publish window).
+Commits: pushed Dec 1, 2026 after 4:45 PM CT (HEAD 0634327).
 
 Method: rows were re-matched to the named load or product from the November audit and compared with the maker's current page, or with Hornady's 2027 Product Catalog ballistics table (https://static.hornady.media/presscenter/docs/1411010468-1794610803-Hornady-2027-Product-Catalog.pdf, published Nov 13, 2026). Street and sale prices seen during Black Friday / Cyber Monday week were not used to change a row unless the maker's regular or list price had changed. `node tools/check-consistency.mjs` prints OK.
 
